@@ -1,2 +1,0 @@
-# V1Lum
-Launcher
